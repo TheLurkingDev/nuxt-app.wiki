@@ -52,3 +52,23 @@ Specify Custom Error
 * Place within `layouts` folder and name file `error.vue`
 
 Nuxt will use this as the default error message. Test by hitting a route not defined within the application.
+
+
+Global CSS
+
+This is applied to _all_ pages and layouts.
+* Place these styles in separate files
+* Add the paths to these files in `nuxt.config.js` in the `CSS[]` array
+
+``` javascript
+/*
+  ** Global CSS
+  */
+  css: [
+    '~/assets/myFile.css'
+  ],
+```
+
+Note that these can be scss files; nuxt will automatically guess the file type by its extension and use the appropriate pre-processor. You will have to install the necessary webpack loaders if you want to use this feature.
+
+_Any time that you make changes to `nuxt.config.js`, you must restart the development server._
