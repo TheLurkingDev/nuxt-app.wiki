@@ -18,6 +18,11 @@ Navigation with `<nuxt-link>`
 <nuxt-link to="/blog">Blogs</nuxt-link>
 ```
 
+You can also pass in an object that defines the route name and its parameters
+``` html
+<nuxt-link to="{ name: 'posts-id', params: { id: related.id }">
+```
+
 
 Using `router-push` to navigate to parameterized route
 
