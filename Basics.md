@@ -135,3 +135,22 @@ computed: {
   }
 }
 ```
+
+These examples retrieve all of the posts from the store, loops through them, and adds a link to each one on the page.
+* In the `script` section:
+``` javascript
+computed: {
+  posts () {
+    return this.$store.state.posts.all
+  }
+}
+```
+
+* In the template section:
+``` html
+<div class="links">
+  <nuxt-link v-for="post in posts" :key="post.id" :to="{ name: 'posts-id, params {id: post.id} }">
+</div>
+```
+
+
