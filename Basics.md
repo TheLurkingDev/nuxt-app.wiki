@@ -17,3 +17,19 @@ Navigation with `<nuxt-link>`
 ``` html
 <nuxt-link to="/blog">Blogs</nuxt-link>
 ```
+
+
+Using `router-push` to navigate to parameterized route
+
+``` html
+data() {
+    return {
+      bid: ''
+    }
+  },
+  methods: {
+    onClick() {
+      this.$router.push('/blog/' + this.bid);
+    }
+  }
+```
