@@ -12,7 +12,7 @@
 </template>
 ```
 
-Navigation with <nuxt-link>
+Navigation with `<nuxt-link>`
 
 ``` html
 <nuxt-link to="/blog">Blogs</nuxt-link>
