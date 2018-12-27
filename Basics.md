@@ -77,3 +77,47 @@ This is applied to _all_ pages and layouts.
 Note that these can be scss files; nuxt will automatically guess the file type by its extension and use the appropriate pre-processor. You will have to install the necessary webpack loaders if you want to use this feature.
 
 _Any time that you make changes to `nuxt.config.js`, you must restart the development server._
+
+
+# Vuex
+
+Nuxt offers two ways to use Vuex
+* Classic mode
+  * A global store that includes everything
+  * Simply create one file within `store` directory
+* Modules mode
+  * Works with Vuex modules
+  * Must create an `index.js` file and another file for each module needed
+
+Using Vuex Modules Mode
+* Create `index.js` within `store` directory
+
+``` javascript
+export const state = () => ({
+
+})
+export const getters = {}
+```
+
+* Create another file for the module (`posts.js` in this example)
+``` javascript
+export const state = () => ({
+  all: [
+    {
+      id: 1,
+      title: 'Post 1',
+      content: 'bla bla bla bla...'
+    },
+    {
+      id: 2,
+      title: 'Post 2',
+      content: 'bla bla bla bla...'
+    },
+    {
+      id: 3,
+      title: 'Post 3',
+      content: 'bla bla bla bla...'
+    }
+]
+})
+```
