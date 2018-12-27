@@ -185,3 +185,8 @@ head() {
     ]
   }
 ```
+
+# Build & Deploy
+*To perform a production build
+`npm run build`
+
