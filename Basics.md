@@ -45,3 +45,8 @@ export default {
 }
 </script>
 ```
+
+Specify Custom Error
+* Place within `layouts` folder and name file `error.vue`
+
+Nuxt will use this as the default error message. Test by hitting a route not defined within the application.
