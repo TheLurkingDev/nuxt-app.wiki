@@ -33,3 +33,15 @@ data() {
     }
   }
 ```
+
+Using a Custom `Layout.vue`
+* Create new vue file within `layouts` directory
+* Specify new file with pages by using `layouts` property
+
+``` html
+export default {
+  name: 'home',  
+  layout: 'blogs'
+}
+</script>
+```
