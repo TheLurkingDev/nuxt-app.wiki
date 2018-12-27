@@ -121,3 +121,17 @@ export const state = () => ({
 ]
 })
 ```
+
+_Note that you must restart the development server for nuxt to activate Vuex._
+
+Nuxt automatically injects the store into all components. 
+* Use `this.$store` to access the Vuex store inside a component.
+
+Example:
+``` javascript
+computed: {
+  post() {
+    return this.$store.state.posts.all.find(post => post.id === this.id)
+  }
+}
+```
